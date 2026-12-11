@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://instrument.work">
-    <img src="readme-banner.png" width="100%" alt="Instrument: AI for everyday work" />
+    <img src="https://raw.githubusercontent.com/instrument-org/.github/main/profile/readme-banner.png" width="100%" alt="Instrument: AI for everyday work" />
   </a>
   <br />
   <br />
